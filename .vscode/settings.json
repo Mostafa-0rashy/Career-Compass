@@ -1,0 +1,101 @@
+{
+  // Flutter SDK path
+  "dart.flutterSdkPath": "/home/ubuntu/flutter",
+  
+  // Hot reload on web (Flutter 3.32 feature)
+  "dart.flutterHotReloadOnSave": "always",
+  "dart.flutterHotRestartOnSave": "never",
+  
+  // Code formatting
+  "editor.formatOnSave": true,
+  "editor.formatOnType": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "explicit",
+    "source.organizeImports": "explicit"
+  },
+  
+  // Dart & Flutter specific settings
+  "dart.lineLength": 100,
+  "dart.insertArgumentPlaceholders": false,
+  "dart.completeFunctionCalls": true,
+  "dart.closingLabels": true,
+  "dart.enableSdkFormatter": true,
+  
+  // Flutter Inspector
+  "dart.flutterOutline": true,
+  "dart.flutterUiGuides": true,
+  "dart.flutterUiGuidesCustomTracking": true,
+  
+  // Performance optimizations
+  "dart.analysisServerFolding": true,
+  "dart.previewFlutterUiGuides": true,
+  "dart.previewFlutterUiGuidesCustomTracking": true,
+  
+  // Testing
+  "dart.runPubGetOnPubspecChanges": "always",
+  "dart.warnWhenEditingFilesOutsideWorkspace": true,
+  
+  // Editor enhancements
+  "editor.rulers": [80, 100],
+  "editor.wordWrap": "wordWrapColumn",
+  "editor.wordWrapColumn": 100,
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "editor.detectIndentation": false,
+  
+  // File associations
+  "files.associations": {
+    "*.dart": "dart"
+  },
+  
+  // Exclude files from search
+  "search.exclude": {
+    "**/build/**": true,
+    "**/.dart_tool/**": true,
+    "**/android/**": true,
+    "**/ios/**": true,
+    "**/linux/**": true,
+    "**/macos/**": true,
+    "**/web/**": true,
+    "**/windows/**": true
+  },
+  
+  // File watcher exclusions for performance
+  "files.watcherExclude": {
+    "**/build/**": true,
+    "**/.dart_tool/**": true,
+    "**/android/**": true,
+    "**/ios/**": true,
+    "**/linux/**": true,
+    "**/macos/**": true,
+    "**/web/**": true,
+    "**/windows/**": true
+  },
+  
+  // Material Design 3 color scheme
+  "workbench.colorTheme": "Default Dark+",
+  
+  // Terminal settings
+  "terminal.integrated.defaultProfile.linux": "bash",
+  "terminal.integrated.cwd": "${workspaceFolder}",
+  
+  // Git settings
+  "git.ignoreLimitWarning": true,
+  
+  // Bracket pair colorization
+  "editor.bracketPairColorization.enabled": true,
+  "editor.guides.bracketPairs": true,
+  
+  // Minimap
+  "editor.minimap.enabled": true,
+  "editor.minimap.maxColumn": 100,
+  
+  // IntelliSense
+  "editor.suggestSelection": "first",
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": false,
+    "strings": true
+  }
+}
+

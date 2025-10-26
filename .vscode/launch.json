@@ -1,0 +1,94 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Flutter (Debug)",
+      "type": "dart",
+      "request": "launch",
+      "program": "lib/main.dart",
+      "flutterMode": "debug",
+      "args": [
+        "--dart-define=ENVIRONMENT=development"
+      ]
+    },
+    {
+      "name": "Flutter (Profile)",
+      "type": "dart",
+      "request": "launch",
+      "program": "lib/main.dart",
+      "flutterMode": "profile",
+      "args": [
+        "--dart-define=ENVIRONMENT=production"
+      ]
+    },
+    {
+      "name": "Flutter (Release)",
+      "type": "dart",
+      "request": "launch",
+      "program": "lib/main.dart",
+      "flutterMode": "release",
+      "args": [
+        "--dart-define=ENVIRONMENT=production"
+      ]
+    },
+    {
+      "name": "Flutter Web (Debug)",
+      "type": "dart",
+      "request": "launch",
+      "program": "lib/main.dart",
+      "deviceId": "web-server",
+      "flutterMode": "debug",
+      "args": [
+        "--web-port=3000",
+        "--web-hostname=0.0.0.0",
+        "--dart-define=ENVIRONMENT=development"
+      ]
+    },
+    {
+      "name": "Flutter Web (Profile)",
+      "type": "dart",
+      "request": "launch",
+      "program": "lib/main.dart",
+      "deviceId": "web-server",
+      "flutterMode": "profile",
+      "args": [
+        "--web-port=3000",
+        "--web-hostname=0.0.0.0",
+        "--dart-define=ENVIRONMENT=production"
+      ]
+    },
+    {
+      "name": "Flutter Web (Release)",
+      "type": "dart",
+      "request": "launch",
+      "program": "lib/main.dart",
+      "deviceId": "web-server",
+      "flutterMode": "release",
+      "args": [
+        "--web-port=3000",
+        "--web-hostname=0.0.0.0",
+        "--dart-define=ENVIRONMENT=production"
+      ]
+    },
+    {
+      "name": "Flutter Test (Debug)",
+      "type": "dart",
+      "request": "launch",
+      "program": "test/",
+      "flutterMode": "debug",
+      "args": [
+        "--dart-define=ENVIRONMENT=test"
+      ]
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Flutter All Platforms",
+      "configurations": [
+        "Flutter (Debug)",
+        "Flutter Web (Debug)"
+      ]
+    }
+  ]
+}
+

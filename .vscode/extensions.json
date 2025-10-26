@@ -1,0 +1,76 @@
+{
+  "recommendations": [
+    // Essential Flutter & Dart
+    "dart-code.dart-code",
+    "dart-code.flutter",
+    
+    // Code Quality & Formatting
+    "ms-vscode.vscode-json",
+    "redhat.vscode-yaml",
+    "ms-vscode.vscode-typescript-next",
+    
+    // Git & Version Control
+    "eamodio.gitlens",
+    "github.vscode-pull-request-github",
+    "github.copilot",
+    "github.copilot-chat",
+    
+    // Productivity & Navigation
+    "ms-vscode.vscode-navigation-history",
+    "alefragnani.bookmarks",
+    "gruntfuggly.todo-tree",
+    "aaron-bond.better-comments",
+    
+    // Flutter Specific Tools
+    "alexisvt.flutter-snippets",
+    "nash.awesome-flutter-snippets",
+    "robert-brunhage.flutter-riverpod-snippets",
+    "luanpotter.dart-import",
+    
+    // UI/UX Development
+    "bradlc.vscode-tailwindcss",
+    "ms-vscode.vscode-css-peek",
+    "formulahendry.auto-rename-tag",
+    
+    // Testing & Debugging
+    "ms-vscode.test-adapter-converter",
+    "hbenl.vscode-test-explorer",
+    "ryanluker.vscode-coverage-gutters",
+    
+    // Documentation & Comments
+    "yzane.markdown-pdf",
+    "shd101wyy.markdown-preview-enhanced",
+    "davidanson.vscode-markdownlint",
+    
+    // Performance & Analysis
+    "ms-vscode.vscode-performance",
+    "wayou.vscode-todo-highlight",
+    
+    // Theme & Icons (Optional)
+    "pkief.material-icon-theme",
+    "material-theme.material-theme",
+    "zhuangtongfa.material-theme",
+    
+    // API Development
+    "humao.rest-client",
+    "ms-vscode.vscode-json5",
+    
+    // Database (if needed)
+    "ms-mssql.mssql",
+    "cweijan.vscode-database-client2",
+    
+    // Docker (if using containerization)
+    "ms-azuretools.vscode-docker",
+    
+    // Additional Utilities
+    "ms-vscode.vscode-settings-sync",
+    "ms-vscode.remote-repositories",
+    "ms-vscode.vscode-speech"
+  ],
+  "unwantedRecommendations": [
+    // Extensions that might conflict with Flutter development
+    "ms-vscode.vscode-typescript",
+    "ms-vscode.vscode-javascript"
+  ]
+}
+
